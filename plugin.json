@@ -1,0 +1,17 @@
+{
+  "name": "aia-messy-excel-csv-cleaner",
+  "displayName": "Làm sạch, chuẩn hóa dữ liệu Excel/CSV lộn xộn quy mô lớn tự động",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-messy-excel-csv-cleaner",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Làm sạch, chuẩn hóa dữ liệu Excel/CSV lộn xộn quy mô lớn tự động - Xây dựng quy trình tự động bằng Python (Polars/Pandas) hoặc Power Query để xử lý các file | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-messy-excel-csv-cleaner cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-messy-excel-csv-cleaner"
+  ]
+}
